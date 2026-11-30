@@ -1,7 +1,6 @@
 const TEAM = [
   { name:"Apoorv Adarsh",   role:"Lead Developer",     focus:"RF Data Simulation · Map Integration · ETL Pipeline", initials:"AA", color:"#06b6d4" },
-  { name:"Aditya Jain",  role:"Data Analyst",       focus:"HDDI Modelling · Sensitivity Analysis · Dashboard Design", initials:"KS", color:"#8b5cf6" },
-  { name:"Tarun Bansal",  role:"Systems Architect",  focus:"Grid Framework · Coverage Tier Logic · Delhi NCR Scaling", initials:"PP", color:"#f59e0b" },
+  { name:"Jayash Jain",  role:"Data Analyst",       focus:"HDDI Modelling · Sensitivity Analysis · Dashboard Design", initials:"KS", color:"#8b5cf6" },
 ];
 
 const LAYERS = [
@@ -55,19 +54,8 @@ export default function About() {
             Campus Network Grid<br />
             <span className="text-cyan-400">Monitoring System</span>
           </h1>
-          <div className="flex justify-center gap-3 flex-wrap mt-2">
-            <span className="text-[10px] px-3 py-1 rounded-full border border-purple-800 text-purple-400">
-              🏆 ITU UMC Data Hackathon 2025–26
-            </span>
-            <span className="text-[10px] px-3 py-1 rounded-full border border-green-800 text-green-400">
-              Bridging the Digital Divide
-            </span>
-            <span className="text-[10px] px-3 py-1 rounded-full border border-yellow-800 text-yellow-400">
-              Team QBits
-            </span>
-          </div>
           <p className="text-gray-500 text-sm leading-relaxed max-w-2xl mx-auto mt-3">
-            Engineered Innovation Layer — ITU UMC Data Hackathon 2025–2026
+            Engineered Innovation Layer — Major Project 2026–2027
             "Bridging the Digital Divide by Uncovering Hidden Digital Deserts."
           </p>
         </div>
@@ -86,8 +74,8 @@ export default function About() {
             <div className="w-8 h-8 rounded-lg flex items-center justify-center text-xs font-bold"
               style={{ background:"#a78bfa20", border:"1px solid #a78bfa44", color:"#a78bfa" }}>ME</div>
             <div>
-              <div className="text-purple-400 text-xs font-bold">Ms. Esperanza Magpantay</div>
-              <div className="text-gray-600 text-[10px]">ITU · Hackathon Mentor · Written correspondence, 5 May 2026</div>
+              <div className="text-purple-400 text-xs font-bold">Dr. Juhi Gupta</div>
+              <div className="text-gray-600 text-[10px]">Major Project · Mentor · Written correspondence, 5 May 2026</div>
             </div>
           </div>
         </div>
